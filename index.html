@@ -1,9 +1,15 @@
 <!DOCTYPE html>
-<html>
+<html lang="en-AU">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Frederick Marto · GRC &amp; Cyber Risk Analyst</title>
+  <title>Null Hour Cyber · Act before the clock starts</title>
+  <meta name="description" content="Null Hour Cyber is an independent security lab: threat hunting, penetration testing and practical remediation. Founded by Frederick Marto, graduate GRC and cyber risk analyst in Melbourne.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta property="og:title" content="Null Hour Cyber · Act before the clock starts">
+  <meta property="og:description" content="Threat hunting, penetration testing and practical remediation, before attackers get there.">
+  <meta property="og:type" content="website">
   <link rel="canonical" href="https://nullhourcyber.com/">
   <link rel="icon" href="assets/favicon-48.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -15,92 +21,73 @@
 
   <header class="nav">
     <div class="wrap nav-inner">
-      <a class="brand" href="#top">
-      <img src="assets/nullhour-horizontal-reverse.svg" alt="Null Hour Cyber">
-      </a>
+      <a class="brand" href="#top"><img src="assets/nullhour-horizontal-reverse.svg" alt="Null Hour Cyber" width="1679" height="446"></a>
       <nav aria-label="Main">
         <a href="#about">About</a>
-        <a href="#experience">Experience</a>
+        <a href="#services">Services</a>
         <a href="#projects">Projects</a>
+        <a href="#founder">Founder</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <!-- HERO -->
+    <!-- 1. HERO -->
     <section class="hero" id="top">
-      <div class="wrap">
-        <p class="eyebrow">Graduate GRC / Cyber Risk Analyst · Melbourne, VIC</p>
-        <h1>Frederick Marto</h1>
-        <p class="lead">I turn security frameworks into plain-English policies, clear risk decisions and fixes that actually get done. My pentesting background means I know what the risks look like up close.</p>
+      <img class="hero-mark" src="assets/nullhour-mark-hero.svg" alt="" aria-hidden="true">
+      <div class="wrap hero-inner">
+        <p class="stamp">T- <b>00:00:00</b></p>
+        <h1>Act before the clock starts.</h1>
+        <p class="lead">Threat hunting, penetration testing and practical remediation for organisations of every size. We find the weaknesses before attackers can use them.</p>
         <div class="cta">
-          <a class="btn btn-primary" href="#contact">Get in touch</a>
-          <a class="btn" href="mailto:frederick.marto@nullhourcyber.com?subject=Resume%20request">Request my resume</a>
+          <a class="btn btn-primary" href="#contact">Work with the lab</a>
+          <a class="btn" href="mailto:frederick.marto@nullhourcyber.com?subject=Resume%20request">Hiring? Request my resume</a>
         </div>
-        <ul class="badges" aria-label="Highlights">
-          <li>NIST CSF 2.0</li>
-          <li>ISO/IEC 27001</li>
-          <li>ASD Essential Eight</li>
-          <li>VPDSS</li>
-          <li>ISC2 CC</li>
+        <p class="founded">Founded by <a href="#founder">Frederick Marto</a>, graduate GRC and cyber risk analyst · Melbourne, VIC</p>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT: vision, mission, values -->
+    <section id="about" class="alt">
+      <div class="wrap">
+        <h2>About the lab</h2>
+        <div class="two-col">
+          <div>
+            <p class="label">Vision</p>
+            <p class="vision">Security that arrives before the attackers do.</p>
+            <p class="muted">A future where attacks find nothing to exploit, because the weaknesses were found first.</p>
+          </div>
+          <div>
+            <p class="label">Mission</p>
+            <p>Null Hour Cyber hunts threats before attackers can use them. We find weaknesses through threat hunting and penetration testing, then help organisations of every size fix them with clear, practical remediation.</p>
+          </div>
+        </div>
+
+        <h3 class="sub">Values</h3>
+        <ul class="values">
+          <li><strong>Integrity first</strong><span>Every engagement is legal, authorised and ethical. No exceptions.</span></li>
+          <li><strong>Work worth coming back for</strong><span>Quality high enough that people want to work with us again.</span></li>
+          <li><strong>Security is never an afterthought</strong><span>We push back when security gets traded for things that matter less.</span></li>
+          <li><strong>Before, not after</strong><span>We look for problems before attackers do.</span></li>
         </ul>
       </div>
     </section>
 
-    <!-- ABOUT -->
-    <section id="about" class="alt">
-      <div class="wrap two-col">
-        <div>
-          <h2>About</h2>
-        </div>
-        <div>
-          <p>I'm a final-year Bachelor of Cyber Security student at Deakin University, graduating February 2027, with a minor in Security Management.</p>
-          <p>Right now I'm a Cyber Security Analyst intern, running framework gap reviews, writing policies and building staff awareness training. At the same time, I lead a student pentesting team for two terms (second term this time), so I bring hands-on technical context to governance and compliance work.</p>
-          <p><strong>Null Hour Cyber</strong> is my independent research lab, where I publish write-ups and tools for small organisations working on their security basics.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section id="experience">
+    <!-- 3. WHAT WE DO -->
+    <section id="services">
       <div class="wrap">
-        <h2>Experience</h2>
-        <ol class="timeline">
-          <li>
-            <div class="when">Oct 2026 – Present</div>
-            <h3>Cyber Security Analyst (Intern)</h3>
-            <p class="where">Community services organisation, Victoria</p>
-            <ul>
-              <li>Assessed the security framework against NIST CSF 2.0 and VPDSS, and recommended prioritised improvements.</li>
-              <li>Drafted security policies, standards and procedures for an organisation-wide improvement program.</li>
-              <li>Proposed staff cyber awareness training and phishing attack simulation tool suitable for the organisation.</li>
-              <li>Coordinating remediation of pentest and audit findings with technology vendors.</li>
-            </ul>
-          </li>
-          <li>
-            <div class="when">Jul 2026 – Present</div>
-            <h3>Project Lead, AppAttack</h3>
-            <p class="where">Hardhat Enterprises capstone, Deakin University</p>
-            <ul>
-              <li>Leading a student pentesting and secure code review team over two terms.</li>
-              <li>Rewrote the rules of engagement template and improved the risk rating methodology.</li>
-              <li>Wrote findings reports and debriefed stakeholders on risk and remediation.</li>
-            </ul>
-          </li>
-          <li>
-            <div class="when">Oct 2024 – Present</div>
-            <h3>IT Support Officer, Tier 2 / SME</h3>
-            <p class="where">Monash University</p>
-            <ul>
-              <li>First escalation point for the Tier 1 team, including MFA and account access issues.</li>
-            </ul>
-          </li>
-        </ol>
+        <h2>What the lab does</h2>
+        <div class="cards cards-4">
+          <article class="card"><h3>Threat hunting</h3><p>Looking for threats already inside the network, before they are used.</p></article>
+          <article class="card"><h3>Penetration testing</h3><p>Testing defences the way an attacker would, with written permission from the system owner.</p></article>
+          <article class="card"><h3>Remediation</h3><p>Clear, prioritised recommendations, plus hands-on help to fix what we find.</p></article>
+          <article class="card"><h3>Security tools</h3><p>Practical fixes for common problems, starting with a NIST CSF 2.0 gap-assessment toolkit (in progress).</p></article>
+        </div>
       </div>
     </section>
 
-    <!-- PROJECTS -->
+    <!-- 4. PROJECTS -->
     <section id="projects" class="alt">
       <div class="wrap">
         <h2>Projects and write-ups</h2>
@@ -119,33 +106,103 @@
       </div>
     </section>
 
-    <!-- SKILLS & CERTS -->
-    <section id="skills">
-      <div class="wrap two-col">
-        <div>
-          <h2>Skills</h2>
-          <ul class="ticks">
-            <li><strong>GRC:</strong> policy writing, gap assessment, risk assessment, remediation tracking</li>
-            <li><strong>Awareness:</strong> training design, clear reporting, briefing non-technical people</li>
-            <li><strong>Technical:</strong> pentesting, secure code review, Burp Suite, nmap, Metasploit, Kali</li>
-            <li><strong>IT &amp; code:</strong> Windows, macOS, Linux, networking, Python, SQL, Git</li>
-          </ul>
+    <!-- 5. FOUNDER -->
+    <section id="founder">
+      <div class="wrap">
+        <h2>Founder</h2>
+        <div class="two-col">
+          <div>
+            <h3>Frederick Marto</h3>
+            <p class="muted">Graduate GRC / Cyber Risk Analyst</p>
+            <ul class="badges" aria-label="Frameworks">
+              <li>NIST CSF 2.0</li>
+              <li>ISO/IEC 27001</li>
+              <li>ASD Essential Eight</li>
+              <li>VPDSS</li>
+            </ul>
+          </div>
+          <div>
+            <p>I'm a final-year Bachelor of Cyber Security student at Deakin University, graduating February 2027, with a minor in Security Management.</p>
+            <p>Right now I'm a Cyber Security Analyst intern, running framework gap reviews, writing policies and building staff awareness training. I'm also in my second term leading a student pentesting team, so I bring hands-on technical context to governance and compliance work.</p>
+          </div>
         </div>
-        <div>
-          <h2>Certifications</h2>
-          <ul class="ticks">
-            <li>ISC2 Certified in Cybersecurity (CC)</li>
-            <li>CompTIA Security+ <span class="muted">(in progress)</span></li>
-          </ul>
+
+        <h3 class="sub">Experience</h3>
+        <ol class="timeline">
+          <li>
+            <div class="when">Oct 2026 – Present</div>
+            <div>
+              <h4>Cyber Security Analyst (Intern)</h4>
+              <p class="where">Community services organisation, Victoria</p>
+              <ul>
+                <li>Assessed the security framework against NIST CSF 2.0 and VPDSS, and recommended prioritised improvements.</li>
+                <li>Drafted security policies, standards and procedures for an organisation-wide improvement program.</li>
+                <li>Proposed staff cyber awareness training and a phishing simulation tool suited to the organisation.</li>
+                <li>Coordinating remediation of pentest and audit findings with technology vendors.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div class="when">Jul 2026 – Present</div>
+            <div>
+              <h4>Project Lead, AppAttack</h4>
+              <p class="where">Hardhat Enterprises capstone, Deakin University</p>
+              <ul>
+                <li>Leading a student pentesting and secure code review team over two terms.</li>
+                <li>Rewrote the rules of engagement template and improved the risk rating methodology.</li>
+                <li>Wrote findings reports and debriefed stakeholders on risk and remediation.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div class="when">Oct 2024 – Present</div>
+            <div>
+              <h4>IT Support Officer, Tier 2 / SME</h4>
+              <p class="where">Monash University</p>
+              <ul>
+                <li>First escalation point for the Tier 1 team, including MFA and account access issues.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+
+        <div class="two-col even">
+          <div>
+            <h3 class="sub">Skills</h3>
+            <ul class="ticks">
+              <li><strong>GRC:</strong> policy writing, gap assessment, risk assessment, remediation tracking</li>
+              <li><strong>Awareness:</strong> training design, clear reporting, briefing non-technical people</li>
+              <li><strong>Technical:</strong> pentesting, secure code review, Burp Suite, nmap, Metasploit, Kali</li>
+              <li><strong>IT &amp; code:</strong> Windows, macOS, Linux, networking, Python, SQL, Git</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="sub">Certifications</h3>
+            <ul class="ticks">
+              <li>ISC2 Certified in Cybersecurity (CC)</li>
+              <li>CompTIA Security+ <span class="muted">(in progress)</span></li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- CONTACT -->
+    <!-- 6. CONTACT -->
     <section id="contact" class="contact">
       <div class="wrap">
-        <h2>Contact</h2>
-        <p class="lead">Hiring for a graduate GRC or cyber risk role? I'd love to talk.</p>
+        <h2>Get in touch</h2>
+        <div class="two-col even">
+          <div>
+            <h3>Hiring?</h3>
+            <p>I'm looking for a graduate GRC or cyber risk role from early 2027.</p>
+            <a class="btn btn-dark" href="mailto:frederick.marto@nullhourcyber.com?subject=Resume%20request">Request my resume</a>
+          </div>
+          <div>
+            <h3>Work with the lab</h3>
+            <p>Need a second set of eyes on your security? Every engagement starts with written permission from the system owner.</p>
+            <a class="btn btn-dark" href="mailto:frederick.marto@nullhourcyber.com?subject=Working%20with%20Null%20Hour%20Cyber">Email the lab</a>
+          </div>
+        </div>
         <ul class="contact-links">
           <li><a href="mailto:frederick.marto@nullhourcyber.com">frederick.marto@nullhourcyber.com</a></li>
           <li><a href="https://www.linkedin.com/in/frederick-marto/" rel="noopener">LinkedIn</a></li>
@@ -157,7 +214,7 @@
 
   <footer class="footer">
     <div class="wrap">
-      <p>© 2027 Frederick Marto · Null Hour Cyber · <a href="/.well-known/security.txt">security.txt</a></p>
+      <p>© 2027 Null Hour Cyber · Frederick Marto · <a href="/.well-known/security.txt">security.txt</a></p>
     </div>
   </footer>
 </body>
